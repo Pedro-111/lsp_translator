@@ -1,0 +1,27 @@
+
+# Entorno virtual
+venv/
+.venv/
+
+# Modelos pesados
+*.h5
+*.tflite
+*.pkl
+*.json
+*.png
+*.ckpt
+*.onnx
+models/
+*/models/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Data
+data/
+lsp_dataset/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
